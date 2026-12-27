@@ -1,20 +1,41 @@
 #!/usr/bin/env python3
-"""Validate the normalized Joes Docs topic catalogue."""
-import json, re, sys
+"""Validate the canonical CSV topic catalogue."""
+import csv, re, sys
 from pathlib import Path
-path = Path(sys.argv[1] if len(sys.argv)>1 else "data/processed/osmosis-topics.json")
-data = json.loads(path.read_text(encoding="utf-8"))
-errors=[]
-topics=data.get("topics", [])
-ids=[t.get("id") for t in topics]
-urls=[t.get("url") for t in topics]
-if len(ids)!=len(set(ids)): errors.append("Duplicate topic IDs found.")
-if len(urls)!=len(set(urls)): errors.append("Duplicate source URLs found.")
-for i,t in enumerate(topics,1):
-    for field in ("id","title","url","category","source_export_date","quality_flags"):
-        if field not in t: errors.append(f"Record {i}: missing {field}.")
-    if t.get("url") and not t["url"].startswith("https://"): errors.append(f"Record {i}: URL must use HTTPS.")
-    if t.get("duration") and not re.fullmatch(r"\d{2}:\d{2}",t["duration"]): errors.append(f"Record {i}: invalid duration.")
+
+path = Path(sys.argv[1] if len(sys.argv) > 1 else "data/processed/osmosis-topics.csv")
+required = {"id", "title", "url", "video_duration", "category", "breadcrumb", "source_export_date", "quality_flags"}
+errors = []
+with path.open(newline="", encoding="utf-8-sig") as source:
+    reader = csv.DictReader(source)
+    fields = set(reader.fieldnames or [])
+    missing = required - fields
+    if missing:
+        errors.append("Missing CSV columns: " + ", ".join(sorted(missing)))
+    rows = list(reader)
+
+ids = [r.get("id", "") for r in rows]
+urls = [r.get("url", "") for r in rows]
+if len(ids) != len(set(ids)):
+    errors.append("Duplicate topic IDs found.")
+if len(urls) != len(set(urls)):
+    errors.append("Duplicate source URLs found.")
+
+for number, row in enumerate(rows, 2):
+    for field in ("id", "title", "url", "category", "source_export_date"):
+        if not (row.get(field) or "").strip():
+            errors.append("Row %d: missing %s." % (number, field))
+    url = (row.get("url") or "").strip()
+    if url and not url.startswith("https://"):
+        errors.append("Row %d: URL must use HTTPS." % number)
+    duration = (row.get("video_duration") or "").strip()
+    if duration and not re.fullmatch(r"\d{2}:\d{2}", duration):
+        errors.append("Row %d: invalid video_duration." % number)
+    topic_id = (row.get("id") or "").strip()
+    if topic_id and not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", topic_id):
+        errors.append("Row %d: invalid topic ID." % number)
+
 if errors:
-    print("\n".join(errors)); raise SystemExit(1)
-print(f"OK: {len(topics)} topics; {len(set(urls))} unique URLs.")
+    print("\n".join(errors))
+    raise SystemExit(1)
+print("OK: %d topics; %d unique URLs; CSV schema valid." % (len(rows), len(set(urls))))
