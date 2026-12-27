@@ -4,12 +4,12 @@ from __future__ import annotations
 import argparse, csv, re
 from pathlib import Path
 
-FIELDS = ["id", "title", "url", "duration", "category", "breadcrumb", "source_export_date", "quality_flags"]
+FIELDS = ["id", "title", "url", "video_duration", "category", "breadcrumb", "source_export_date", "quality_flags"]
 
 def clean(value):
     if value is None:
         return ""
-    return re.sub(r"\\s+", " ", str(value)).strip()
+    return re.sub(r"\s+", " ", str(value)).strip()
 
 def slug(value):
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", value.lower())).strip("-")
@@ -38,7 +38,7 @@ def main():
         if exported_title and exported_title != title:
             flags.append("Title-column mismatch: exported title is '%s', topic field is '%s'." % (exported_title, title))
         topics.append({"id": slug(title), "title": title, "url": url,
-                       "duration": clean(row.get("data2")), "category": category,
+                       "video_duration": clean(row.get("data2")), "category": category,
                        "breadcrumb": breadcrumb, "source_export_date": args.export_date,
                        "quality_flags": " | ".join(flags)})
     args.output.parent.mkdir(parents=True, exist_ok=True)
