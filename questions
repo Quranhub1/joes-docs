@@ -1,91 +1,128 @@
-# Joes Docs — Question Bank Index
+# Joes Docs — Questions
 
-> **Scope:** This file is a navigational index of the 38 imported question records. It contains original topic labels and concise study prompts, not the full proprietary question stems, answer choices, explanations, or media. Consult the authorised source for the complete question.
+> **Organisation:** Original file order. Question records retain their IDs and concise topic labels; this file is an index, not a rewritten question bank.
 
-- **Records indexed:** 38
+- **Records:** 38
 - **Source capture date:** 2026-12-27
-- **Primary concentration:** Respiratory medicine
-- **Organisation:** Specialty → topic → question ID
 
-## How to use this index
+## Questions
 
-Use the stable question IDs (Q001–Q038) when creating original notes, answer rationales, or discussion records. Keep independently authored explanations in separate Markdown files and cite clinical references. Do not copy protected question text or answer explanations into this repository without permission.
+### Q001
+Acute severe asthma: clinical sign of impending respiratory failure
 
+### Q002
+Type I hypersensitivity: allergen cross-linking on mast cells
 
-## 01 · Asthma and allergic airway disease
+### Q003
+Aspirin-exacerbated respiratory disease and leukotriene imbalance
 
-- **Q001** — Acute severe asthma: clinical sign of impending respiratory failure
-- **Q002** — Type I hypersensitivity: allergen cross-linking on mast cells
-- **Q003** — Aspirin-exacerbated respiratory disease and leukotriene imbalance
-- **Q004** — Asthma pathology: eosinophilic protein crystals and airway remodeling
-- **Q005** — Confirming suspected asthma with pulmonary function testing
-- **Q006** — Severe asthma exacerbation: fatigue and rising carbon dioxide
-- **Q007** — Asthma diagnosis in an obese patient with nocturnal symptoms
-- **Q008** — Expected pulmonary function pattern in asthma
-- **Q009** — Escalating controller therapy for inadequately controlled asthma
-- **Q010** — Short-acting bronchodilator mechanism in acute asthma
-- **Q011** — Exercise-induced bronchoconstriction: diagnostic and management approach
-- **Q012** — Common adverse effect of inhaled beta-2 agonist therapy
-- **Q016** — Leukotriene receptor antagonists in aspirin-sensitive asthma
-- **Q017** — Zileuton and the arachidonic acid pathway
-- **Q018** — Theophylline toxicity risk with a CYP-interacting antibiotic
-- **Q020** — Bronchoprovocation testing when baseline spirometry is normal
-- **Q027** — Acute severe asthma management during pregnancy
-- **Q028** — Asthma control assessment during early pregnancy
-- **Q029** — Asthma severity classification during pregnancy
-- **Q030** — Adjusting asthma therapy during pregnancy
+### Q004
+Asthma pathology: eosinophilic protein crystals and airway remodeling
 
-## 02 · COPD and chronic obstructive airway disease
+### Q005
+Confirming suspected asthma with pulmonary function testing
 
-- **Q013** — Medication escalation during an acute COPD exacerbation
-- **Q014** — Antimuscarinic therapy for COPD-related bronchoconstriction
-- **Q034** — Additional evaluation of a suspected COPD exacerbation
-- **Q037** — Persistent cough and exertional dyspnea in a former smoker
+### Q006
+Severe asthma exacerbation: fatigue and rising carbon dioxide
 
-## 03 · Other respiratory and pulmonary disorders
+### Q007
+Asthma diagnosis in an obese patient with nocturnal symptoms
 
-- **Q023** — Unilateral wheezing in a young child: suspected foreign-body aspiration
-- **Q024** — Cystic fibrosis: pulmonary and gastrointestinal manifestations
-- **Q025** — Primary ciliary dyskinesia and situs inversus
-- **Q026** — Dynamic upper-airway obstruction in an infant
-- **Q032** — Acute bronchitis and supportive diagnosis
-- **Q035** — Massive hemoptysis with a suspected pulmonary malignancy
-- **Q036** — Upper-airway cough syndrome and postnasal drainage
-- **Q038** — Interstitial lung disease with restrictive imaging features
+### Q008
+Expected pulmonary function pattern in asthma
 
-## 04 · Cardiovascular and fluid-related differentials
+### Q009
+Escalating controller therapy for inadequately controlled asthma
 
-- **Q031** — Acute dyspnea with pulmonary congestion: suspected heart failure
-- **Q033** — Initial evaluation of dyspnea with preserved ejection fraction
+### Q010
+Short-acting bronchodilator mechanism in acute asthma
 
-## 05 · Renal, electrolyte and autonomic pharmacology
+### Q011
+Exercise-induced bronchoconstriction: diagnostic and management approach
 
-- **Q015** — Severe hyperkalemia: adjunctive intracellular potassium shift
-- **Q019** — Bethanechol mechanism at muscarinic receptors
-- **Q022** — Bethanechol-associated complications in a patient with neurogenic bladder
+### Q012
+Common adverse effect of inhaled beta-2 agonist therapy
 
-## 06 · Rheumatology and systemic disease
+### Q013
+Medication escalation during an acute COPD exacerbation
 
-- **Q021** — Sicca symptoms and cholinergic treatment: suspected Sjögren syndrome
+### Q014
+Antimuscarinic therapy for COPD-related bronchoconstriction
 
-## Imported topic library
+### Q015
+Severe hyperkalemia: adjunctive intracellular potassium shift
 
-The following ten topic pages were imported as metadata records and are separate from the question index:
+### Q016
+Leukotriene receptor antagonists in aspirin-sensitive asthma
 
-- [Rheumatoid arthritis](../library/rheumatology/rheumatoid-arthritis.md)
-- [Reactive arthritis](../library/rheumatology/reactive-arthritis.md)
-- [Raynaud phenomenon](../library/rheumatology/raynaud-phenomenon.md)
-- [Psoriatic arthritis](../library/rheumatology/psoriatic-arthritis.md)
-- [Polymyositis](../library/rheumatology/polymyositis.md)
-- [Limited systemic sclerosis (CREST)](../library/rheumatology/limited-systemic-sclerosis-crest.md)
-- [Dermatomyositis](../library/rheumatology/dermatomyositis.md)
-- [Ankylosing spondylitis](../library/rheumatology/ankylosing-spondylitis.md)
-- [Antiphospholipid syndrome](../library/hematology/antiphospholipid-syndrome.md)
-- [Osteomyelitis](../library/infectious-diseases/osteomyelitis.md)
+### Q017
+Zileuton and the arachidonic acid pathway
 
-## Editorial and data-integrity notes
+### Q018
+Theophylline toxicity risk with a CYP-interacting antibiotic
 
-- The original export was captured on 2026-12-27.
-- The index classifies the 38 visible question records by their principal learning objective; some questions integrate multiple disciplines.
-- QBank records are represented by stable IDs and paraphrased labels only. Full question text, answer options, explanations, and embedded media are intentionally not reproduced here.
-- The imported topic library has separate data-quality flags documented in [the import audit](data/reports/import-audit-2026-12-27.md).
+### Q019
+Bethanechol mechanism at muscarinic receptors
+
+### Q020
+Bronchoprovocation testing when baseline spirometry is normal
+
+### Q021
+Sicca symptoms and cholinergic treatment: suspected Sjögren syndrome
+
+### Q022
+Bethanechol-associated complications in a patient with neurogenic bladder
+
+### Q023
+Unilateral wheezing in a young child: suspected foreign-body aspiration
+
+### Q024
+Cystic fibrosis: pulmonary and gastrointestinal manifestations
+
+### Q025
+Primary ciliary dyskinesia and situs inversus
+
+### Q026
+Dynamic upper-airway obstruction in an infant
+
+### Q027
+Acute severe asthma management during pregnancy
+
+### Q028
+Asthma control assessment during early pregnancy
+
+### Q029
+Asthma severity classification during pregnancy
+
+### Q030
+Adjusting asthma therapy during pregnancy
+
+### Q031
+Acute dyspnea with pulmonary congestion: suspected heart failure
+
+### Q032
+Acute bronchitis and supportive diagnosis
+
+### Q033
+Initial evaluation of dyspnea with preserved ejection fraction
+
+### Q034
+Additional evaluation of a suspected COPD exacerbation
+
+### Q035
+Massive hemoptysis with a suspected pulmonary malignancy
+
+### Q036
+Upper-airway cough syndrome and postnasal drainage
+
+### Q037
+Persistent cough and exertional dyspnea in a former smoker
+
+### Q038
+Interstitial lung disease with restrictive imaging features
+
+## Notes
+
+- Questions are listed in the same sequence as the source file.
+- The IDs provide stable references for future notes and explanations.
+- Full source question text, answer options, explanations, and media are not reproduced in this public index.
