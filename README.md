@@ -1,32 +1,33 @@
 # Joes Docs
 
-A structured medical learning and research repository. The project separates source cataloguing from independently authored educational material.
+Joes Docs is a structured medical learning and research library. Its human-facing content is organised as Markdown pages by medical specialty, with topic indexes and source references.
 
-## Repository principles
-- Preserve provenance: record source URLs and export dates.
-- Do not treat scraped descriptions, partial transcripts, or third-party questions as original Joes Docs content.
-- Public catalogue files contain metadata only. Protected Osmosis learning content is not republished here.
-- Medical content authored for Joes Docs must include references, a review date, and an explicit review status.
-- Flag conflicting source fields instead of silently correcting them.
+## Start here
+- [Browse the medical library](library/README.md)
+- [Browse the Osmosis source index](osmosis/topic-index.md)
+- [Read the import audit](data/reports/import-audit-2026-12-27.md)
 
-## Current import
-The 2026-12-27 export is maintained in **CSV format only**: [data/processed/osmosis-topics.csv](data/processed/osmosis-topics.csv). CSV is the canonical source-controlled catalogue; no duplicate Excel or JSON catalogue is maintained. Findings are documented in [the import audit](data/reports/import-audit-2026-12-27.md).
+## Repository layout
+- `library/`: human-facing topic pages organised by specialty.
+- `medical/`: original Joes Docs educational notes and study resources.
+- `osmosis/`: source navigation, templates, and catalogue documentation.
+- `data/reports/`: import audit and data-quality reports.
+- `schemas/`: data contracts.
+- `scripts/`: repeatable import and validation utilities.
+- `docs/`: project architecture and contributor guidance.
 
-## Structure
-- data/processed/: normalized CSV source metadata.
-- data/reports/: import and validation reports.
-- schemas/: data contract documentation.
-- scripts/: repeatable import and validation utilities.
-- osmosis/: topic catalogue, templates, and source-navigation notes.
-- medical/: original Joes Docs medical learning resources, organized by specialty.
+## Data organisation
+Spreadsheet files are treated as source inputs, not as the library interface. Imported records are converted into individual Markdown topic pages and linked from the library index. The published library does not require users to browse CSV or Excel sheets.
 
-## Run the importer
-```bash
-python scripts/import_osmosis_export.py osmosis-org-2026-12-27.csv
-python scripts/validate_topics.py
-```
+The initial import contains 10 topic records from the 2026-12-27 export. The source catalogue was converted into specialty-organised pages. These pages preserve topic identifiers, source URLs, durations, export dates, source classification, and data-quality warnings.
 
-The importer accepts CSV as the canonical input and emits a metadata-only CSV catalogue. It excludes descriptions, transcript excerpts, image URLs, and question-bank material from public outputs.
+## Content integrity
+- Preserve source provenance and export dates.
+- Flag conflicting source fields; do not silently correct them.
+- Do not present partial transcript excerpts as complete transcripts.
+- Do not treat third-party source material as original Joes Docs content.
+- Original medical notes must include references, a review date, and a review status.
+- Catalogue pages are not clinically validated medical guidance.
 
-## Status
-This is an initial 10-record import, not a complete Osmosis catalogue or a clinically validated medical reference library.
+## Current status
+The initial 10 imported topic records are organised into Markdown pages. This is a starting collection, not a complete medical reference library.
