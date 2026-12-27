@@ -4,6 +4,12 @@
 > **Last reviewed:** 2026-12-27  
 > **Scope:** Original educational summary; treatment decisions require assessment and current specialist guidance.
 
+## Visual reference
+
+![Osmosis visual reference for rheumatoid arthritis](https://www.osmosis.org/_next/image?url=https%3A%2F%2Fd16qt3wv6xm098.cloudfront.net%2Fd3jNBjurQAiVtZPY5Rr_7K9zTF_TnbIQ%2F_.jpg&w=640&q=83)
+
+_Image source: Osmosis. Externally hosted image; availability and reuse are subject to the source site's terms._
+
 ## 1. Definition
 
 Rheumatoid arthritis (RA) is a chronic systemic autoimmune disease characterized by inflammatory synovitis. Persistent inflammation can damage cartilage, erode bone, deform joints, and affect organs beyond the musculoskeletal system.
