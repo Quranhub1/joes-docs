@@ -1,13 +1,16 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/Quranhub1/joes-docs/blob/main/schemas/topic.schema.json",
-  "title": "Joes Docs topic metadata",
+  "title": "Joes Docs CSV topic record",
+  "description": "Field-level contract for one row in data/processed/osmosis-topics.csv.",
   "type": "object",
   "required": [
     "id",
     "title",
     "url",
+    "video_duration",
     "category",
+    "breadcrumb",
     "source_export_date",
     "quality_flags"
   ],
@@ -22,35 +25,25 @@
     },
     "url": {
       "type": "string",
-      "format": "uri"
+      "format": "uri",
+      "pattern": "^https://"
     },
-    "duration": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "pattern": "^[0-9]{2}:[0-9]{2}$"
+    "video_duration": {
+      "type": "string",
+      "pattern": "^\\d{2}:\\d{2}$"
     },
     "category": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "breadcrumb": {
-      "type": [
-        "string",
-        "null"
-      ]
+      "type": "string"
     },
     "source_export_date": {
       "type": "string",
       "format": "date"
     },
     "quality_flags": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "content_status": {
       "type": "string"
     }
   },
