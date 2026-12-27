@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Quranhub1/joes-docs/blob/main/schemas/topic.schema.json",
+  "title": "Joes Docs topic metadata",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "url",
+    "category",
+    "source_export_date",
+    "quality_flags"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "duration": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{2}:[0-9]{2}$"
+    },
+    "category": {
+      "type": "string"
+    },
+    "breadcrumb": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_export_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "quality_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
